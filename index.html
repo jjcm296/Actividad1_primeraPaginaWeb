@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jordan | Portafolio</title>
+    <meta name="description" content="Portafolio de Jordan: estudiante de Ingeniería de Software en la Universidad Veracruzana. Proyectos, tecnologías y contacto." />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- Encabezado: solo navegación -->
+<header class="site-header" role="banner">
+    <nav class="site-nav" aria-label="Principal">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">Jordan</a>
+
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <ul id="menu" class="menu" role="list">
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#tecnologias">Tecnologías</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#estadisticas">Estadísticas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Contenido principal -->
+<main id="contenido">
+    <!-- Hero (presentación) -->
+    <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+        <div class="container hero-flex">
+            <!-- Foto -->
+            <div class="hero-foto">
+                <img src="./img/jordan.jpeg" alt="Foto de Jordan" width="220" height="220" />
+            </div>
+
+            <!-- Texto -->
+            <div class="hero-texto">
+                <h1 id="titulo-principal">¡Hola! 👋 Soy Jordan</h1>
+                <p class="subtitulo">
+                    Estudiante de Ingeniería de Software en la Universidad Veracruzana (6° semestre)
+                </p>
+
+                <blockquote class="frase">
+                    <p>“Sigo aprendiendo todos los días. Me encanta programar, resolver problemas reales y trabajar en equipo.”</p>
+                </blockquote>
+
+                <div class="cta-group">
+                    <a class="btn" href="#proyectos">Ver proyectos</a>
+                    <a class="btn btn-secundario" href="#contacto">Contactar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="seccion" aria-labelledby="h-sobre-mi">
+        <div class="container">
+            <h2 id="h-sobre-mi">Sobre mí</h2>
+            <p>
+                Soy un estudiante apasionado por el desarrollo de software, actualmente enfocado en crear soluciones reales con tecnologías modernas.
+                Me gusta trabajar tanto en frontend como en backend, y me interesa especialmente el desarrollo de sistemas interactivos.
+            </p>
+        </div>
+    </section>
+
+    <!-- Tecnologías -->
+    <section id="tecnologias" class="seccion" aria-labelledby="h-tecnologias">
+        <div class="container">
+            <h2 id="h-tecnologias">Tecnologías y herramientas</h2>
+
+            <article aria-labelledby="h-lenguajes">
+                <h3 id="h-lenguajes">Lenguajes de programación</h3>
+                <ul class="tech-grid" role="list">
+                    <li><figure><img src="./img/technologies/java.svg" alt="Java" width="50" height="50" /><figcaption>Java</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/javascript.svg" alt="JavaScript" width="50" height="50" /><figcaption>JavaScript</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/python.svg" alt="Python" width="50" height="50" /><figcaption>Python</figcaption></figure></li>
+                </ul>
+            </article>
+
+            <article aria-labelledby="h-frontend">
+                <h3 id="h-frontend">Frontend (Web)</h3>
+                <ul class="tech-grid" role="list">
+                    <li><figure><img src="./img/technologies/html5.svg" alt="HTML5" width="50" height="50" /><figcaption>HTML5</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/css3.svg" alt="CSS3" width="50" height="50" /><figcaption>CSS3</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/react.svg" alt="React" width="50" height="50" /><figcaption>React</figcaption></figure></li>
+                </ul>
+            </article>
+
+            <article aria-labelledby="h-movil">
+                <h3 id="h-movil">Desarrollo móvil</h3>
+                <ul class="tech-grid" role="list">
+                    <li><figure><img src="./img/technologies/react.svg" alt="React Native" width="50" height="50" /><figcaption>React Native</figcaption></figure></li>
+                </ul>
+            </article>
+
+            <article aria-labelledby="h-backend">
+                <h3 id="h-backend">Backend & Frameworks</h3>
+                <ul class="tech-grid" role="list">
+                    <li><figure><img src="./img/technologies/spring.svg" alt="Spring Boot" width="50" height="50" /><figcaption>Spring Boot</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/nodejs.svg" alt="Node.js" width="50" height="50" /><figcaption>Node.js</figcaption></figure></li>
+                </ul>
+            </article>
+
+            <article aria-labelledby="h-bd">
+                <h3 id="h-bd">Bases de datos</h3>
+                <ul class="tech-grid" role="list">
+                    <li><figure><img src="./img/technologies/mysql.svg" alt="MySQL" width="50" height="50" /><figcaption>MySQL</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/postgresql.svg" alt="PostgreSQL" width="50" height="50" /><figcaption>PostgreSQL</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/mongodb.svg" alt="MongoDB" width="50" height="50" /><figcaption>MongoDB</figcaption></figure></li>
+                </ul>
+            </article>
+
+            <article aria-labelledby="h-herramientas">
+                <h3 id="h-herramientas">Herramientas y entornos</h3>
+                <ul class="tech-grid" role="list">
+                    <li><figure><img src="./img/technologies/git.svg" alt="Git" width="50" height="50" /><figcaption>Git</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/intellij.svg" alt="IntelliJ IDEA" width="50" height="50" /><figcaption>IntelliJ IDEA</figcaption></figure></li>
+                    <li><figure><img src="./img/technologies/vscode.svg" alt="VS Code" width="50" height="50" /><figcaption>VS Code</figcaption></figure></li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="seccion" aria-labelledby="h-proyectos">
+        <div class="container">
+            <h2 id="h-proyectos">Proyectos destacados</h2>
+
+            <article class="proyecto" aria-labelledby="p1-titulo">
+                <header><h3 id="p1-titulo">ConcentraTDA</h3></header>
+                <p>Aplicación móvil con gamificación para ayudar a niños con TDAH a estudiar mediante tarjetas y videojuegos educativos.</p>
+                <p><a class="link" href="https://github.com/jjcm296/Anfeca" target="_blank" rel="noopener">Ver en GitHub</a></p>
+            </article>
+
+            <article class="proyecto" aria-labelledby="p2-titulo">
+                <header><h3 id="p2-titulo">VenCloud</h3></header>
+                <p>Sistema de punto de venta completo usando Spring Boot y React, enfocado en negocios pequeños y medianos.</p>
+                <p><a class="link" href="https://github.com/jjcm296/PDVMWeb" target="_blank" rel="noopener">Ver en GitHub</a></p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section id="estadisticas" class="seccion" aria-labelledby="h-estadisticas">
+        <div class="container">
+            <h2 id="h-estadisticas">Mis estadísticas de GitHub</h2>
+            <figure class="stats-fig">
+                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjcm296&layout=compact" alt="Lenguajes más usados en GitHub de jjcm296" loading="lazy" />
+                <figcaption>Top lenguajes</figcaption>
+            </figure>
+
+            <figure class="stats-fig">
+                <img src="https://github-readme-stats.vercel.app/api?username=jjcm296&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub de jjcm296" loading="lazy" />
+                <figcaption>Actividad reciente</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="seccion" aria-labelledby="h-contacto">
+        <div class="container">
+            <h2 id="h-contacto">Contacto</h2>
+            <address class="contacto">
+                <ul role="list">
+                    <li><a class="link" href="mailto:jordanjaircruzmendoza@gmail.com">📧 jordanjaircruzmendoza@gmail.com</a></li>
+                    <li><a class="link" href="mailto:zs22017019@estudiantes.uv.mx">📧 zs22017019@estudiantes.uv.mx</a></li>
+                </ul>
+            </address>
+        </div>
+    </section>
+</main>
+
+<!-- Pie de página -->
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <small>&copy; <span id="anio"></span> Jordan — Portafolio. Hecho con ❤️ y mucho café.</small>
+    </div>
+</footer>
+
+<noscript>Esta página utiliza un poco de JavaScript para la navegación móvil.</noscript>
+<script src="script.js"></script>
+</body>
+</html>
